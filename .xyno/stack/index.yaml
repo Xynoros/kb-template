@@ -35,7 +35,6 @@ spec:
     resources:
       limits:
         memory: 2G
-    pdfsAtOnce: 1
   weaver:
     image: ghcr.io/xynolog/xynolog-weaver:26.12.1@sha256:f682bf3e29a431be9075dcca450ef0668a633e5f86a4712b09b48b2e59fc8bbc
     resources:
