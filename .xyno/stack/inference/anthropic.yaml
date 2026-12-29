@@ -34,5 +34,6 @@ spec:
           model: claude-sonnet-5-5
           provider: anthropic
       yield:
-        model: claude-sonnet-5-5
-        provider: anthropic
+        resource:
+          model: claude-sonnet-5-5
+          provider: anthropic
