@@ -1,17 +1,17 @@
 # Xynolog knowledge base template
 
 A knowledge base with nothing in it yet, ready to run with the
-[`xynolog` launcher](https://github.com/xynolog/cli).
+[`xynoros` launcher](https://github.com/xynoros/cli).
 
 ## Start a knowledge base from it
 
 - **On GitHub:** press **Use this template**. The first push runs
   `.github/workflows/template-init.yml`, which names the new knowledge base
-  for its repository (`<owner>.github.io:<repo>`, the identity `xynolog init`
+  for its repository (`<owner>.github.io:<repo>`, the identity `xynoros init`
   derives from a git origin) and then deletes itself. Clone the new
-  repository and run `xynolog start --config anthropic`; later starts use
+  repository and run `xynoros start --config anthropic`; later starts use
   the config the last one did.
-- **From the launcher:** `xynolog init --from-template` copies this
+- **From the launcher:** `xynoros init --from-template` copies this
   repository's `.xyno/stack/` into a new knowledge base, and
   `--devcontainer` copies `.devcontainer/` too. `init` writes the
   knowledge base's own identity; it never copies this one.
@@ -19,12 +19,12 @@ A knowledge base with nothing in it yet, ready to run with the
 ## What is in it
 
 - `.xyno/config.yaml`: the knowledge base's identity.
-- `.xyno/stack/`: the stack's documents, as `xynolog init --inference
+- `.xyno/stack/`: the stack's documents, as `xynoros init --inference
   anthropic --embedding ollama:nomic-embed-text` writes them. Anthropic
   serves inference and a local Ollama embeds.
-- `.devcontainer/`: runs the stack in a GitHub codespace, for `xynolog start
+- `.devcontainer/`: runs the stack in a GitHub codespace, for `xynoros start
   --runtime codespace`. `post-create.sh` installs the launcher from
-  xynolog/cli's newest release, checked against its checksums and build
+  Xynoros/cli's newest release, checked against its checksums and build
   provenance; `post-start.sh` starts the stack. The codespace reads the
   Anthropic key from the `ANTHROPIC_API_KEY` Codespaces user secret.
 
