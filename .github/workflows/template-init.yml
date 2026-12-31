@@ -1,5 +1,5 @@
 # Runs once, in a repository made from Xynoros/kb-template: gives the new
-# knowledge base its own identity, the one `xynolog init` derives from a git
+# knowledge base its own identity, the one `xynoros init` derives from a git
 # origin (<owner_lc>.github.io:<repo>), and then deletes itself.
 name: Template init
 
