@@ -1,4 +1,4 @@
-# Runs once, in a repository made from xynolog/kb-template: gives the new
+# Runs once, in a repository made from Xynoros/kb-template: gives the new
 # knowledge base its own identity, the one `xynolog init` derives from a git
 # origin (<owner_lc>.github.io:<repo>), and then deletes itself.
 name: Template init
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   init:
-    if: github.repository != 'xynolog/kb-template'
+    if: github.repository != 'Xynoros/kb-template'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
